@@ -35,19 +35,19 @@ Set the alarm automatically according on schedule.
 - Progress Bar : Calculate the progress of the preparation in percent and display as bar
 
 - Order Setting
- 1.Provides re-location of listview by drag and drop
+ 1. Provides re-location of listview by drag and drop
 
- 2.The position is stored in the db and used to set the alarm
+ 2. The position is stored in the db and used to set the alarm
 
 - Extra time calculation 
- 1.Allocate the extra time before and after the scheduling procedure
+ 1. Allocate the extra time before and after the scheduling procedure
 
- 2.Only received for the first time after installation
+ 2. Only received for the first time after installation
 
 - Checklist 
- 1.Enter checklist using AlertDialog
+ 1. Enter checklist using AlertDialog
 
- 2.Delete, add function
+ 2. Delete, add function
 
 ### Timeline
 - ~04/03 : Idea draft
